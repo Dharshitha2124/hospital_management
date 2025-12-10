@@ -1,0 +1,110 @@
+/* static/css/doctor_set_availability.css */
+
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color:  #a0f6a7;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+
+
+.form-container {
+
+    width: 400px;
+
+    margin: 80px auto;
+
+    background: #ffffff;
+    
+
+    padding: 25px 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+}
+
+
+
+h2 {
+
+    text-align: center;
+
+    color: #a0f6a7;
+
+    margin-bottom: 18px;
+
+}
+
+
+
+label {
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    display: block;
+
+    margin: 10px 0 6px;
+
+    color: #374151;
+
+}
+
+
+
+input[type="date"],
+
+select {
+
+    width: 100%;
+
+    padding: 10px;
+
+    border: 1px solid  #a0f6a7;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    box-sizing: border-box;
+
+}
+
+
+
+button {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 20px;
+
+    background: #a0f6a7;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+
+}
+
+
+
+button:hover { background: #a0f6a7; }
